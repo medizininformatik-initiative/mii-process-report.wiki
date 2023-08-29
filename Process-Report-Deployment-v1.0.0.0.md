@@ -24,14 +24,14 @@ Deploying the report process plugin to the DSF involves copying the process jar-
     - **DIC:**
     ```diff
     @@ +45,1 @@
-           DEV_DSF_BPE_PROCESS_EXCLUDED: >-
+           DEV_DSF_BPE_PROCESS_EXCLUDED: |
     +        medizininformatik-initiativede_reportReceive|1.0
     ```
     - **HRP:**
     ```diff
     @@ +45,2 @@
-           DEV_DSF_BPE_PROCESS_EXCLUDED: >-
-    +        medizininformatik-initiativede_reportAutostart|1.0,
+           DEV_DSF_BPE_PROCESS_EXCLUDED: |
+    +        medizininformatik-initiativede_reportAutostart|1.0
     +        medizininformatik-initiativede_reportSend|1.0
     ```
 
