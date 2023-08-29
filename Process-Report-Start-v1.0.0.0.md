@@ -79,41 +79,41 @@ The individual parts of the command have the following meaning:
 
 ```xml
 <Task xmlns="http://hl7.org/fhir">
-	<meta>
-		<profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-send-start|1.0"/>
-	</meta>
-	<instantiatesCanonical value="http://medizininformatik-initiative.de/bpe/Process/reportSend|1.0"/>
-	<status value="requested" />
-	<intent value="order"/>
-	<!-- Example: <authoredOn value="2022-11-16T15:00:00+01:00"/> -->
-	<authoredOn value="<REPLACE-WITH-DATE-AND-TIME>"/>
-	<requester>
-		<type value="Organization"/>
-		<identifier>
-			<system value="http://dsf.dev/sid/organization-identifier"/>
-			<!-- Example: <value value="ukhd.de"/> -->
-			<value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"/>
-		</identifier>
-	</requester>
-	<restriction>
-		<recipient>
-			<type value="Organization"/>>
-			<identifier>
-				<system value="http://dsf.dev/sid/organization-identifier"/>
-				<!-- Example: <value value="ukhd.de"/> -->
-			<value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"/>
-			</identifier>
-		</recipient>
-	</restriction>
-	<input>
-		<type>
-			<coding>
-				<system value="http://dsf.dev/fhir/CodeSystem/bpmn-message"/>
-				<code value="message-name"/>
-			</coding>
-		</type>
-		<valueString value="reportSendStart"/>
-	</input>
+    <meta>
+        <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-send-start|1.0"/>
+    </meta>
+    <instantiatesCanonical value="http://medizininformatik-initiative.de/bpe/Process/reportSend|1.0"/>
+    <status value="requested"/>
+    <intent value="order"/>
+    <!-- Example: <authoredOn value="2022-11-16T15:00:00+01:00"/> -->
+    <authoredOn value="<REPLACE-WITH-DATE-AND-TIME>"/>
+    <requester>
+        <type value="Organization"/>
+        <identifier>
+            <system value="http://dsf.dev/sid/organization-identifier"/>
+            <!-- Example: <value value="ukhd.de"/> -->
+            <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"/>
+        </identifier>
+    </requester>
+    <restriction>
+        <recipient>
+            <type value="Organization"/>
+            <identifier>
+                <system value="http://dsf.dev/sid/organization-identifier"/>
+                <!-- Example: <value value="ukhd.de"/> -->
+                <value value="<REPLACE-WITH-YOUR-ORGANIZATION-IDENTIFIER>"/>
+            </identifier>
+        </recipient>
+    </restriction>
+    <input>
+        <type>
+            <coding>
+                <system value="http://dsf.dev/fhir/CodeSystem/bpmn-message"/>
+                <code value="message-name"/>
+            </coding>
+        </type>
+        <valueString value="reportSendStart"/>
+    </input>
 </Task>
 ```
 
