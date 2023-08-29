@@ -158,7 +158,7 @@ The individual parts of the command have the following meaning:
         <valueString value="reportAutostartStart"/>
     </input>
     <!-- Uncomment to define another report interval as the default value every 7 days -->
-	<!-- Example: <valueString value="P28D"/> creates and sends a report to the HRP once a month (every 28 days) -->
+    <!-- Example: <valueString value="P28D"/> creates and sends a report to the HRP once a month (every 28 days) -->
     <!-- 
     <input>
         <type>
