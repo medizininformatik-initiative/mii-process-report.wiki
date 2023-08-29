@@ -10,7 +10,7 @@ Deploying the report process plugin to the DSF involves copying the process jar-
 - Add the [mii-process-report-1.0.0.0-RC1.jar](https://github.com/medizininformatik-initiative/mii-process-report/releases/download/v1.0.0.0-RC1/mii-process-report-1.0.0.0-RC1.jar) to the DSF BPE folder `/opt/bpe/process`:
 
   ```
-   wget https://github.com/medizininformatik-initiative/mii-process-report/releases/download/v1.0.0.0/mii-process-report-1.0.0.0-RC1.jar
+   wget https://github.com/medizininformatik-initiative/mii-process-report/releases/download/v1.0.0.0-RC1/mii-process-report-1.0.0.0-RC1.jar
   ```
 
  Make sure the process is readable by the bpe user or group, for example by executing:  
