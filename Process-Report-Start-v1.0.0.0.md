@@ -43,11 +43,11 @@ The start/stop report autostart process and the report send process can be start
 
 **report start autostart process:**
 
-[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&_profile=http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-send-start|1.0](https://dsf-fhir-base-url/fhir/Task?status=draft&_profile=http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-start|1.0)
+[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&_profile=http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-start|1.0](https://dsf-fhir-base-url/fhir/Task?status=draft&_profile=http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-start|1.0)
 
 **report stop autostart process:**
 
-[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&_profile=http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-send-start|1.0](https://dsf-fhir-base-url/fhir/Task?status=draft&_profile=http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-stop|1.0)
+[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&_profile=http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-stop|1.0](https://dsf-fhir-base-url/fhir/Task?status=draft&_profile=http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-stop|1.0)
 
 
 ### Commandline
