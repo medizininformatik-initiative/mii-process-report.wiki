@@ -24,7 +24,7 @@ https://<dsf-fhir-base-url>/fhir/Bundle?identifier=http://medizininformatik-init
 
 The individual parts of the command have the following meaning:
 
-* `search-bundle.xml` contains the corresponding search Bundle resource that can be found [here](https://github.com/medizininformatik-initiative/mii-process-report/blob/v1.0.0.0-RC1/src/test/resources/fhir/Bundle/search-bundle.xml)
+* `search-bundle.xml` contains the corresponding search Bundle resource that can be found [here](https://github.com/medizininformatik-initiative/mii-process-report/blob/v1.0.0.0-RC2/src/test/resources/fhir/Bundle/search-bundle.xml)
 * `client-certificate.pem` contains your client-certificate
 * `client-certificate_private-key.pem` contains the private-key belonging to your client-certificate
 * `<dsf-fhir-base-url>` needs to be replaced with the base url of your DSF FHIR server
