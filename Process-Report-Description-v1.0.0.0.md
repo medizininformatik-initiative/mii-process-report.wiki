@@ -23,8 +23,8 @@ The report **send process** is used at a DIC to create and send a CDS implementa
 - Validate the search Bundle based on allowed search parameters and HTTP methods.
 - Create the report by executing the search Bundle against the local CDS FHIR store.
 - Provide the report on the local DSF FHIR server for the HRP.
-- Receive and store a receipt whether the HRP was able to successfully download the report from the local DSF FHIR server.
-- If configured: Notification of the DIC via e-mail about about the receipt and the corresponding link for access of the provided report.
+- Receive and store a receipt whether the HRP was able to successful or erroneous download the report from the local DSF FHIR server.
+- If configured: Notification of the DIC via e-mail about the receipt and the corresponding link for access of the provided report. An error message is sent if errors occur.
 
 ## Report: Receive Process
 
@@ -32,6 +32,6 @@ The report **receive process** is used at a HRP to download and store a CDS impl
 
 - Download a report from a DIC DSF FHIR server.
 - Store the report on the local DSF FHIR server.
-- If configured: Notification of the HRP via e-mail about retrieval and storage of the report and the corresponding link for access.
-- Send a receipt whether the HRP was able to successfully download the report from the DIC DSF FHIR server.
+- If configured: Notification of the HRP via e-mail about retrieval and storage of the report and the corresponding link for access. An error message is sent if errors occur.
+- Send a receipt whether the HRP was able to successfully or erroneous download the report from the DIC DSF FHIR server.
 
