@@ -1,6 +1,7 @@
 This report process can be used to send a weekly report about the CDS implementation progress of the MII core data-set (CDS) from a Data Integration Center (DIC) to a Health Research Platform (HRP). The infrastructure and communincation messages on which the process is based can be seen in the following figure. The organizations use the [Data Sharing Framework (DSF)](https://dsf.dev) for deployment and execution of the process.
 
-![Report: Process Figure](figures/report-v1.0.0.0.svg)
+![Report: Process Figure](figures/report-v1.0.0.0-light.svg#gh-light-mode-only)
+![Report: Process Figure](figures/report-v1.0.0.0-dark.svg#gh-dark-mode-only)
 
 In the following descriptions is important to differentiate between the *DSF FHIR server* and the *CDS FHIR store*. The DSF FHIR server contains all FHIR resources of the DSF needed for process flow and the CDS FHIR store (shown as database symbol in the process figure) contains the FHIR resources (i.e. the actual data) on which the report is based. These are two different FHIR servers.
 
