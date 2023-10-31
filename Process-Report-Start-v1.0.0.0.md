@@ -117,17 +117,17 @@ The individual parts of the command have the following meaning:
     <!-- Example: <value value="forschen-fuer-gesundheit.de" /> -->
     <!--
     <input>
-       <type>
-          <coding>
-             <system value="http://medizininformatik-initiative.de/fhir/CodeSystem/report" />
-             <code value="hrp-identifier" />
-          </coding>
+        <type>
+            <coding>
+                <system value="http://medizininformatik-initiative.de/fhir/CodeSystem/report" />
+                <code value="hrp-identifier" />
+            </coding>
         </type>
         <valueReference>
-          <type value="Organization" />
+            <type value="Organization" />
             <identifier>
-              <system value="http://dsf.dev/sid/organization-identifier" />
-              <value value="REPLACE-WITH-HRP-IDENTIFIER" />
+                <system value="http://dsf.dev/sid/organization-identifier" />
+                <value value="REPLACE-WITH-HRP-IDENTIFIER" />
             </identifier>
         </valueReference>
     </input>
@@ -205,17 +205,17 @@ The individual parts of the command have the following meaning:
     <!-- Example: <value value="forschen-fuer-gesundheit.de" /> -->
     <!--
     <input>
-       <type>
-          <coding>
-             <system value="http://medizininformatik-initiative.de/fhir/CodeSystem/report" />
-             <code value="hrp-identifier" />
-          </coding>
+        <type>
+            <coding>
+                <system value="http://medizininformatik-initiative.de/fhir/CodeSystem/report" />
+                <code value="hrp-identifier" />
+            </coding>
         </type>
         <valueReference>
-          <type value="Organization" />
+            <type value="Organization" />
             <identifier>
-              <system value="http://dsf.dev/sid/organization-identifier" />
-              <value value="REPLACE-WITH-HRP-IDENTIFIER" />
+                <system value="http://dsf.dev/sid/organization-identifier" />
+                <value value="REPLACE-WITH-HRP-IDENTIFIER" />
             </identifier>
         </valueReference>
     </input>
