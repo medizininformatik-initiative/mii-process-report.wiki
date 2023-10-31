@@ -2,7 +2,7 @@ The report process can be configured using the following mandatory and optional 
 
 **Important:**
 
-To receive eMail notifications, configure the [e-mail environment variables](https://dsf.dev/stable/maintain/configuration/bpe.html) described as part of the DSF BPE deployment starting with `DEV_DSF_BPE_MAIL_...`.
+To receive eMail notifications, configure the [e-mail environment variables](https://dsf.dev/stable/maintain/bpe/configuration.html) described as part of the DSF BPE deployment starting with `DEV_DSF_BPE_MAIL_...`.
 
 
 ## DIC Mandatory
@@ -16,6 +16,14 @@ To receive eMail notifications, configure the [e-mail environment variables](htt
 
 
 ## DIC as Needed
+
+### DE_MEDIZININFORMATIK_INITIATIVE_REPORT_DIC_HRP_IDENTIFIER
+- **Property:** de.medizininformatik.initiative.report.dic.hrp.identifier
+- **Required:** No
+- **Processes:** medizininformatik-initiativede_reportSend
+- **Description:** The identifier of the HRP which should receive the report
+- **Recommendation:** Only configure if more than one HRP exists in your network
+- **Example:** `forschen-fuer-gesundheit.de`
 
 ### DE_MEDIZININFORMATIK_INITIATIVE_REPORT_DIC_FHIR_DATALOGGINGENABLED
 - **Property:** de.medizininformatik.initiative.report.dic.fhir.dataLoggingEnabled

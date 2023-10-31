@@ -23,6 +23,7 @@ The report **autostart process** can be used by a DIC to automatically trigger t
 
 The report **send process** is used at a DIC to create and send a CDS implementation progress report to a HRP. This subprocess performs the following steps:
 
+- Select a HRP target based on process input, environment variable or allow-list search (precedence in this order)
 - Download the search Bundle, on which the report should be based on, from the HRP.
 - Validate the search Bundle based on allowed search parameters and HTTP methods.
 - Create the report by executing the search Bundle against the local CDS FHIR store.
