@@ -113,6 +113,26 @@ The individual parts of the command have the following meaning:
         </type>
         <valueString value="reportSendStart"/>
     </input>
+    <!-- Uncomment to define the HRP which should receive the report (use only if multiple HRP exist) -->
+    <!-- Example: <value value="forschen-fuer-gesundheit.de" /> -->
+    <!--
+    <input>
+		<type>
+			<coding>
+				<system value="http://medizininformatik-initiative.de/fhir/CodeSystem/report" />
+				<code value="hrp-identifier" />
+			</coding>
+		</type>
+		<valueReference>
+			<type value="Organization" />
+			<identifier>
+				<system value="http://dsf.dev/sid/organization-identifier" />
+				<value value="REPLACE-WITH-HRP-IDENTIFIER" />
+			</identifier>
+		</valueReference>
+	</input>
+    -->
+
 </Task>
 ```
 
