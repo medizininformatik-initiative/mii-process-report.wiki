@@ -8,7 +8,7 @@ This report process can be used to send a weekly report about the CDS implementa
 
 In the following descriptions is important to differentiate between the *DSF FHIR server* and the *CDS FHIR store*. The DSF FHIR server contains all FHIR resources of the DSF needed for process flow and the CDS FHIR store (shown as database symbol in the process figure) contains the FHIR resources (i.e. the actual data) on which the report is based. These are two different FHIR servers.
 
-The report process in `v1.1.0.0` is composed of 3 different subprocesses:
+The report process in `v1.1.x.x` is composed of 3 different subprocesses:
 
 
 ## Report: Autostart Process
