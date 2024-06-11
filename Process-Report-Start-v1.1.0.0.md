@@ -24,7 +24,7 @@ https://<dsf-fhir-base-url>/fhir/Bundle?identifier=http://medizininformatik-init
 
 The individual parts of the command have the following meaning:
 
-* `search-bundle.xml` contains the corresponding search Bundle resource that can be found [here](https://github.com/medizininformatik-initiative/mii-process-report/blob/v1.1.0.0/src/test/resources/fhir/Bundle/search-bundle.xml). This search Bundle is based on the repository [kds-report](https://github.com/medizininformatik-initiative/kds-report).
+* `search-bundle-v1.1.xml` contains the corresponding search Bundle resource that can be found [here](https://github.com/medizininformatik-initiative/mii-process-report/blob/v1.1.0.0/src/test/resources/fhir/Bundle/search-bundle-v1.1.xml). This search Bundle is based on the repository [kds-report](https://github.com/medizininformatik-initiative/kds-report).
 * `client-certificate.pem` contains your client-certificate
 * `client-certificate_private-key.pem` contains the private-key belonging to your client-certificate
 * `<dsf-fhir-base-url>` needs to be replaced with the base url of your DSF FHIR server
@@ -38,15 +38,15 @@ The start/stop report autostart process and the report send process can be start
 
 **Report Send Process:**
 
-[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportSend/1.0/reportSendStart](https://dsf-fhir-base-url/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportSend/1.0/reportSendStart)
+[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportSend/1.1/reportSendStart](https://dsf-fhir-base-url/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportSend/1.1/reportSendStart)
 
 **Report Start Autostart Process:**
 
-[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportAutostart/1.0/reportAutostartStart](https://dsf-fhir-base-url/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportAutostart/1.0/reportAutostartStart)
+[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportAutostart/1.1/reportAutostartStart](https://dsf-fhir-base-url/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportAutostart/1.1/reportAutostartStart)
 
 **Report Stop Autostart Process:**
 
-[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportAutostart/1.0/reportAutostartStop](https://dsf-fhir-base-url/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportAutostart/1.0/reportAutostartStop)
+[https://`<dsf-fhir-base-url>`/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportAutostart/1.1/reportAutostartStop](https://dsf-fhir-base-url/fhir/Task?status=draft&identifier=http://dsf.dev/sid/task-identifier|http://medizininformatik-initiative.de/bpe/Process/reportAutostart/1.1/reportAutostartStop)
 
 
 ### Commandline
@@ -79,9 +79,9 @@ The individual parts of the command have the following meaning:
 ```xml
 <Task xmlns="http://hl7.org/fhir">
     <meta>
-        <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-send-start|1.0"/>
+        <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-send-start|1.1"/>
     </meta>
-    <instantiatesCanonical value="http://medizininformatik-initiative.de/bpe/Process/reportSend|1.0"/>
+    <instantiatesCanonical value="http://medizininformatik-initiative.de/bpe/Process/reportSend|1.1"/>
     <status value="requested"/>
     <intent value="order"/>
     <!-- Example: <authoredOn value="2022-11-16T15:00:00+01:00"/> -->
@@ -141,9 +141,9 @@ The individual parts of the command have the following meaning:
 ```xml
 <Task xmlns="http://hl7.org/fhir">
     <meta>
-        <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-start|1.0"/>
+        <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-start|1.1"/>
     </meta>
-    <instantiatesCanonical value="http://medizininformatik-initiative.de/bpe/Process/reportAutostart|1.0"/>
+    <instantiatesCanonical value="http://medizininformatik-initiative.de/bpe/Process/reportAutostart|1.1"/>
     <status value="requested"/>
     <intent value="order"/>
     <!-- Example: <authoredOn value="2022-11-16T15:00:00+01:00"/> -->
@@ -228,9 +228,9 @@ The individual parts of the command have the following meaning:
 ```xml
 <Task xmlns="http://hl7.org/fhir">
    <meta>
-      <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-stop|1.0"/>
+      <profile value="http://medizininformatik-initiative.de/fhir/StructureDefinition/task-report-autostart-stop|1.1"/>
    </meta>
-   <instantiatesCanonical value="http://medizininformatik-initiative.de/bpe/Process/reportAutostart|1.0"/>
+   <instantiatesCanonical value="http://medizininformatik-initiative.de/bpe/Process/reportAutostart|1.1"/>
    <status value="requested"/>
    <intent value="order"/>
    <!-- Example: <authoredOn value="2022-11-16T15:00:00+01:00"/> -->
