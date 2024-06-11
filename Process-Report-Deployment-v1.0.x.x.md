@@ -41,9 +41,9 @@ Deploying the report process plugin to the DSF involves copying the process jar-
 
 ## Configuration 
 
-- The configuration of the report process is described [here](Process-Report-Configuration-v1.0.0.0).
+- The configuration of the report process is described [here](Process-Report-Configuration-v1.0.x.x).
 
 
 ## Preparations & Starting the Report Autostart/Send Process
 
-- How to prepare the HRP DSF FHIR server as well as how to start/stop the report autostart process and to start the report send process at a DIC is described [here](Process-Report-Start-v1.0.0.0).
+- How to prepare the HRP DSF FHIR server as well as how to start/stop the report autostart process and to start the report send process at a DIC is described [here](Process-Report-Start-v1.0.x.x).
