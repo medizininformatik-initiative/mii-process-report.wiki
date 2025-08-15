@@ -68,8 +68,8 @@ To receive eMail notifications, configure the [e-mail environment variables](htt
 - **Recommendation:** Use docker secret file to configure
 - **Example:** `/run/secrets/hospital_ca.pem`
 
-### DE_MEDIZININFORMATIK_INITIATIVE_REPORT_DIC_FHIR_SERVER_OAUTH2_ISSUER_URL
-- **Property:** de.medizininformatik.initiative.report.dic.fhir.server.oauth2.issuer.url
+### DE_MEDIZININFORMATIK_INITIATIVE_REPORT_DIC_FHIR_SERVER_OAUTH2_URL
+- **Property:** de.medizininformatik.initiative.report.dic.fhir.server.oauth2.url
 - **Required:** No
 - **Processes:** medizininformatik-initiativede_reportSend
 - **Description:** The base url of the oidc provider
