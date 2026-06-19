@@ -1,6 +1,6 @@
 # MII Process Report 
 
-## v2.0.x.x (DSF v2.x) - Preview
+## v2.0.x.x (DSF v2.x)
 
 - [Process Description](Process-Report-Description-v2.0.x.x)
 - [Process Deployment](Process-Report-Deployment-v2.0.x.x)
